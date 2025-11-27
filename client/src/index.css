@@ -51,8 +51,8 @@
   --muted: 240 5% 96%;
   --muted-foreground: 0 0% 45%;
   
-  --accent: 211 100% 50%; /* Apple Blue (optional accent) */
-  --accent-foreground: 0 0% 100%;
+  --accent: 120 100% 50%; /* Bright Green from Logo */
+  --accent-foreground: 0 0% 0%;
   
   --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 98%;

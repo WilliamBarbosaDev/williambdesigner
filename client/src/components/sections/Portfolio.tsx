@@ -1,17 +1,21 @@
 import { motion } from "framer-motion";
 import { reveal, staggerContainer } from "@/lib/animations";
-import project1 from "@assets/generated_images/minimalist_laptop_website_mockup.png";
-import project2 from "@assets/generated_images/minimalist_mobile_app_mockup.png";
-import project3 from "@assets/generated_images/minimalist_branding_identity_mockup.png";
 
-// Duplicating projects to fill the grid as requested (6-9 items)
+// Project Images
+import verJuris from "@assets/Design sem nome (4) 1_1764253540069.png";
+import casi from "@assets/Design sem nome (5) 1_1764253540071.png";
+import verGroup from "@assets/Design sem nome (6) 1_1764253540072.png";
+import marmitas from "@assets/Design sem nome (7) 1_1764253540073.png";
+import aiCourse from "@assets/Gemini_Generated_Image_3v679w3v679w3v67 1_1764253540076.png";
+import aiCourseDark from "@assets/Gemini_Generated_Image_lvr5owlvr5owlvr5 1_1764253540077.png";
+
 const portfolioItems = [
-  { image: project1, title: "Architecture Studio", category: "Website" },
-  { image: project2, title: "Finance App", category: "App Design" },
-  { image: project3, title: "Mono Brand", category: "Identity" },
-  { image: project2, title: "Wellness Tracker", category: "App Design" },
-  { image: project1, title: "Interior Decor", category: "Website" },
-  { image: project3, title: "Tech Startup", category: "Identity" },
+  { image: verJuris, title: "VerJuris Advocacia", category: "Site Institucional" },
+  { image: casi, title: "CASI Imobiliária", category: "Site Corporativo" },
+  { image: verGroup, title: "VerGroup Contabilidade", category: "Landing Page" },
+  { image: marmitas, title: "Marmitas Fit da Lili", category: "E-commerce / Delivery" },
+  { image: aiCourse, title: "Curso IA na Prática", category: "Página de Vendas" },
+  { image: aiCourseDark, title: "Curso IA (Dark Mode)", category: "Página de Vendas" },
 ];
 
 export default function Portfolio() {

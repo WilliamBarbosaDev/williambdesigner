@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { reveal } from "@/lib/animations";
-import profileImage from "@assets/generated_images/minimalist_professional_designer_headshot.png";
+import profileImage from "@assets/style-_clean_minimalist_tech-casual_fitted_black_crew-neck_t-shirt_for_a_modern_streamlined_silhoue_r57kzasbcvzsnofvq2bs_7 1_1764253540081.png";
 
 export default function About() {
   return (
@@ -18,7 +18,7 @@ export default function About() {
               <img 
                 src={profileImage}
                 alt="William B" 
-                className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+                className="w-full h-full object-cover hover:scale-105 transition-all duration-700"
               />
             </div>
             {/* Decorative element */}

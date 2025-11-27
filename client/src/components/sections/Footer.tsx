@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
+import logoWhite from "@assets/Group 36_1764253540078.png";
 
 export default function Footer() {
   return (
@@ -21,7 +22,7 @@ export default function Footer() {
             href="mailto:contato@williamdesign.com"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="bg-white text-black px-10 py-5 rounded-full text-lg font-bold flex items-center gap-3 hover:bg-gray-200 transition-colors"
+            className="bg-[#00FF00] text-black px-10 py-5 rounded-full text-lg font-bold flex items-center gap-3 hover:bg-[#32CD32] transition-colors"
           >
             Iniciar Projeto <ArrowRight size={20} />
           </motion.a>
@@ -29,7 +30,7 @@ export default function Footer() {
 
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
           <div className="col-span-1 md:col-span-2">
-            <h3 className="text-2xl font-bold mb-6">William B Designer</h3>
+            <img src={logoWhite} alt="William B Designer" className="w-48 mb-6" />
             <p className="text-gray-400 font-light max-w-sm">
               Design minimalista e estratégico para marcas que desejam se destacar no mercado digital com elegância e eficiência.
             </p>

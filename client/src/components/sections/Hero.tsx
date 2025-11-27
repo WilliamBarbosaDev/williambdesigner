@@ -40,7 +40,7 @@ export default function Hero() {
               href="#contact"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="w-full sm:w-auto bg-black text-white px-8 py-4 rounded-full text-base font-medium shadow-lg shadow-black/10 flex items-center justify-center gap-2"
+              className="w-full sm:w-auto bg-black text-white px-8 py-4 rounded-full text-base font-medium shadow-lg shadow-black/10 flex items-center justify-center gap-2 hover:bg-[#32CD32] hover:text-black transition-colors"
             >
               Iniciar Projeto <ArrowRight size={18} />
             </motion.a>

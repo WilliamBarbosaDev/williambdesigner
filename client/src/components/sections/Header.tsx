@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { Link } from "wouter";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import logo from "@assets/Group 39_1764253540080.png";
 
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -30,8 +31,8 @@ export default function Header() {
       }`}
     >
       <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
-        <a href="#" className="text-xl md:text-2xl font-semibold tracking-tight text-black z-50 relative">
-          William B Designer
+        <a href="#" className="z-50 relative block w-40 md:w-48">
+          <img src={logo} alt="William B Designer" className="w-full h-auto object-contain" />
         </a>
 
         {/* Desktop Nav */}
