@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { reveal } from "@/lib/animations";
-import profileImage from "@assets/freepik__the-style-is-candid-image-photography-with-natural__24977 1.png";
+import profileImage from "@assets/freepik__the-style-is-candid-image-photography-with-natural__24972 1_1764253961922.png";
 
 export default function About() {
   return (
