@@ -22,7 +22,7 @@ export default function Portfolio() {
   return (
     <section id="portfolio" className="py-24 bg-white">
       <div className="container mx-auto px-6 md:px-12">
-        <motion.div 
+        <motion.div
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
@@ -37,7 +37,7 @@ export default function Portfolio() {
           </h2>
         </motion.div>
 
-        <motion.div 
+        <motion.div
           variants={staggerContainer}
           initial="hidden"
           whileInView="visible"
@@ -56,8 +56,8 @@ export default function Portfolio() {
             >
               <div className="overflow-hidden rounded-xl bg-gray-100 aspect-[4/3] mb-5 relative shadow-sm transition-shadow duration-300 group-hover:shadow-[0_0_25px_rgba(0,255,0,0.15)]">
                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors z-10 border-2 border-transparent group-hover:border-[#00FF00]/20 rounded-xl" />
-                <motion.img 
-                  src={item.image} 
+                <motion.img
+                  src={item.image}
                   alt={item.title}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
@@ -75,7 +75,7 @@ export default function Portfolio() {
         </motion.div>
 
         <div className="mt-16 text-center">
-          <a href="#" className="inline-block text-sm font-semibold text-black border-b border-black pb-1 hover:opacity-70 transition-opacity">
+          <a href="https://www.behance.net/williambarbosawb" target="_blank" rel="noopener noreferrer" className="inline-block text-sm font-semibold text-black border-b border-black pb-1 hover:opacity-70 transition-opacity">
             Ver todos os projetos
           </a>
         </div>

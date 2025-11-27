@@ -13,10 +13,29 @@ const benefits = [
 
 export default function Benefits() {
   return (
-    <section className="py-24 bg-gray-900 text-white">
-      <div className="container mx-auto px-6 md:px-12">
+    <section className="py-24 bg-gray-900 text-white relative overflow-hidden">
+      {/* Liquid Background Effect */}
+      <div className="absolute inset-0 opacity-30 pointer-events-none">
+        <motion.div
+          animate={{
+            scale: [1, 1.2, 1],
+            rotate: [0, 45, 0],
+            x: ["-10%", "10%", "-10%"],
+            y: ["-10%", "10%", "-10%"],
+          }}
+          transition={{
+            duration: 20,
+            repeat: Infinity,
+            repeatType: "mirror",
+            ease: "easeInOut"
+          }}
+          className="absolute -top-1/2 -left-1/2 w-[200%] h-[200%] bg-[radial-gradient(circle_at_center,_rgba(0,255,0,0.15),_transparent_50%)] blur-[120px]"
+        />
+      </div>
+
+      <div className="container mx-auto px-6 md:px-12 relative z-10">
         <div className="flex flex-col md:flex-row gap-16 items-center">
-          <motion.div 
+          <motion.div
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
@@ -40,9 +59,9 @@ export default function Benefits() {
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
-                  className="flex items-center gap-4 p-4 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors"
+                  className="flex items-center gap-4 p-4 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors backdrop-blur-sm"
                 >
-                  <CheckCircle2 className="text-white shrink-0" size={20} />
+                  <CheckCircle2 className="text-[#00FF00] shrink-0" size={20} />
                   <span className="text-sm md:text-base font-medium tracking-wide">{benefit}</span>
                 </motion.div>
               ))}

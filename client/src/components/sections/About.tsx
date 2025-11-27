@@ -15,9 +15,9 @@ export default function About() {
         >
           <div className="w-full md:w-1/2 relative">
             <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-gray-200 relative shadow-xl group hover:shadow-[0_0_30px_rgba(0,255,0,0.15)] transition-shadow duration-500">
-              <img 
+              <img
                 src={profileImage}
-                alt="William B" 
+                alt="William B"
                 className="w-full h-full object-cover hover:scale-105 transition-all duration-700 filter grayscale hover:grayscale-0"
               />
               <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500 border-2 border-transparent group-hover:border-[#00FF00]/20 rounded-2xl pointer-events-none" />
@@ -36,14 +36,12 @@ export default function About() {
               Design com propósito e estratégia.
             </h2>
             <p className="text-gray-600 text-lg leading-relaxed mb-6 font-light">
-              Olá, sou William. Minha missão é ajudar marcas a se destacarem através do minimalismo. 
-              Acredito que o design não é apenas sobre estética, mas sobre clareza e função.
+              Olá, sou William. Mais do que designer, sou um estrategista digital focado em resultados. Minha missão é transformar visitantes em clientes através de interfaces inteligentes e funcionais.
             </p>
             <p className="text-gray-600 text-lg leading-relaxed mb-8 font-light">
-              Com anos de experiência no mercado digital, crio interfaces que respiram, comunicam e convertem, 
-              eliminando o ruído para focar no que realmente importa: sua mensagem.
+              Especialista em Landing Pages de alta conversão, Sites Institucionais e Páginas de Vendas, integro Design Estratégico e Automações com Inteligência Artificial para alavancar o crescimento da sua empresa na internet.
             </p>
-            
+
             <div className="grid grid-cols-2 gap-8">
               <div>
                 <h3 className="text-3xl font-bold text-black mb-1">5+</h3>

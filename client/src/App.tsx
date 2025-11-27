@@ -15,12 +15,15 @@ function Router() {
   );
 }
 
+import WhatsAppButton from "@/components/WhatsAppButton";
+
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <Toaster />
         <Router />
+        <WhatsAppButton />
       </TooltipProvider>
     </QueryClientProvider>
   );
