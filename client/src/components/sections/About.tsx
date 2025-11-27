@@ -1,0 +1,61 @@
+import { motion } from "framer-motion";
+import { reveal } from "@/lib/animations";
+import profileImage from "@assets/generated_images/minimalist_professional_designer_headshot.png";
+
+export default function About() {
+  return (
+    <section id="about" className="py-24 bg-gray-50/50">
+      <div className="container mx-auto px-6 md:px-12">
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-100px" }}
+          variants={reveal}
+          className="flex flex-col md:flex-row items-center gap-16 max-w-5xl mx-auto"
+        >
+          <div className="w-full md:w-1/2 relative">
+            <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-gray-200 relative shadow-xl">
+              <img 
+                src={profileImage}
+                alt="William B" 
+                className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+              />
+            </div>
+            {/* Decorative element */}
+            <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-white p-4 rounded-xl shadow-lg hidden md:flex items-center justify-center">
+              <span className="text-4xl">👋</span>
+            </div>
+          </div>
+
+          <div className="w-full md:w-1/2">
+            <span className="text-sm font-semibold tracking-widest text-gray-400 uppercase mb-4 block">
+              Quem Sou
+            </span>
+            <h2 className="text-3xl md:text-4xl font-bold text-black mb-6">
+              Design com propósito e estratégia.
+            </h2>
+            <p className="text-gray-600 text-lg leading-relaxed mb-6 font-light">
+              Olá, sou William. Minha missão é ajudar marcas a se destacarem através do minimalismo. 
+              Acredito que o design não é apenas sobre estética, mas sobre clareza e função.
+            </p>
+            <p className="text-gray-600 text-lg leading-relaxed mb-8 font-light">
+              Com anos de experiência no mercado digital, crio interfaces que respiram, comunicam e convertem, 
+              eliminando o ruído para focar no que realmente importa: sua mensagem.
+            </p>
+            
+            <div className="grid grid-cols-2 gap-8">
+              <div>
+                <h3 className="text-3xl font-bold text-black mb-1">5+</h3>
+                <p className="text-sm text-gray-500">Anos de Experiência</p>
+              </div>
+              <div>
+                <h3 className="text-3xl font-bold text-black mb-1">100+</h3>
+                <p className="text-sm text-gray-500">Projetos Entregues</p>
+              </div>
+            </div>
+          </div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}

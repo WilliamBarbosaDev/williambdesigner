@@ -1,0 +1,69 @@
+import { motion } from "framer-motion";
+import { ArrowRight } from "lucide-react";
+
+export default function Footer() {
+  return (
+    <footer id="contact" className="bg-black text-white pt-24 pb-12">
+      <div className="container mx-auto px-6 md:px-12">
+        
+        {/* CTA Section inside Footer */}
+        <div className="flex flex-col md:flex-row items-center justify-between border-b border-white/10 pb-20 mb-20 gap-10">
+          <div className="text-center md:text-left">
+            <h2 className="text-4xl md:text-6xl font-bold mb-4 tracking-tight">
+              Pronto para elevar <br />
+              sua presença digital?
+            </h2>
+            <p className="text-gray-400 text-lg font-light">
+              Vamos criar algo extraordinário juntos.
+            </p>
+          </div>
+          <motion.a
+            href="mailto:contato@williamdesign.com"
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+            className="bg-white text-black px-10 py-5 rounded-full text-lg font-bold flex items-center gap-3 hover:bg-gray-200 transition-colors"
+          >
+            Iniciar Projeto <ArrowRight size={20} />
+          </motion.a>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+          <div className="col-span-1 md:col-span-2">
+            <h3 className="text-2xl font-bold mb-6">William B Designer</h3>
+            <p className="text-gray-400 font-light max-w-sm">
+              Design minimalista e estratégico para marcas que desejam se destacar no mercado digital com elegância e eficiência.
+            </p>
+          </div>
+          
+          <div>
+            <h4 className="font-bold mb-6 text-lg">Menu</h4>
+            <ul className="space-y-4 text-gray-400 font-light">
+              <li><a href="#hero" className="hover:text-white transition-colors">Início</a></li>
+              <li><a href="#portfolio" className="hover:text-white transition-colors">Portfólio</a></li>
+              <li><a href="#services" className="hover:text-white transition-colors">Serviços</a></li>
+              <li><a href="#about" className="hover:text-white transition-colors">Quem Sou</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-bold mb-6 text-lg">Social</h4>
+            <ul className="space-y-4 text-gray-400 font-light">
+              <li><a href="#" className="hover:text-white transition-colors">Instagram</a></li>
+              <li><a href="#" className="hover:text-white transition-colors">LinkedIn</a></li>
+              <li><a href="#" className="hover:text-white transition-colors">Behance</a></li>
+              <li><a href="#" className="hover:text-white transition-colors">WhatsApp</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-white/10 text-sm text-gray-500 font-light">
+          <p>&copy; 2024 William B Designer. Todos os direitos reservados.</p>
+          <div className="flex gap-6 mt-4 md:mt-0">
+            <a href="#" className="hover:text-white transition-colors">Privacidade</a>
+            <a href="#" className="hover:text-white transition-colors">Termos</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
