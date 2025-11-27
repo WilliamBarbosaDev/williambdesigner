@@ -20,9 +20,12 @@ export default function Footer() {
           </div>
           <motion.a
             href="mailto:contato@williamdesign.com"
-            whileHover={{ scale: 1.05 }}
+            whileHover={{ 
+              scale: 1.05,
+              boxShadow: "0 0 25px rgba(0, 255, 0, 0.4)"
+            }}
             whileTap={{ scale: 0.95 }}
-            className="bg-[#00FF00] text-black px-10 py-5 rounded-full text-lg font-bold flex items-center gap-3 hover:bg-[#32CD32] transition-colors"
+            className="bg-[#00FF00] text-black px-10 py-5 rounded-full text-lg font-bold flex items-center gap-3 hover:bg-[#32CD32] transition-colors shadow-[0_0_15px_rgba(0,255,0,0.2)]"
           >
             Iniciar Projeto <ArrowRight size={20} />
           </motion.a>

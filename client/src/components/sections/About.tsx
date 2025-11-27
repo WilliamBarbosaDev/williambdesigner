@@ -14,13 +14,13 @@ export default function About() {
           className="flex flex-col md:flex-row items-center gap-16 max-w-5xl mx-auto"
         >
           <div className="w-full md:w-1/2 relative">
-            <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-gray-200 relative shadow-xl group">
+            <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-gray-200 relative shadow-xl group hover:shadow-[0_0_30px_rgba(0,255,0,0.15)] transition-shadow duration-500">
               <img 
                 src={profileImage}
                 alt="William B" 
                 className="w-full h-full object-cover hover:scale-105 transition-all duration-700 filter grayscale hover:grayscale-0"
               />
-              <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500" />
+              <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500 border-2 border-transparent group-hover:border-[#00FF00]/20 rounded-2xl pointer-events-none" />
             </div>
             {/* Decorative element */}
             <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-white p-4 rounded-xl shadow-lg hidden md:flex items-center justify-center">

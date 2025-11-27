@@ -38,18 +38,27 @@ export default function Hero() {
           >
             <motion.a
               href="#contact"
-              whileHover={{ scale: 1.05 }}
+              whileHover={{ 
+                scale: 1.05,
+                boxShadow: "0 0 25px rgba(0, 255, 0, 0.25)"
+              }}
               whileTap={{ scale: 0.95 }}
-              className="w-full sm:w-auto bg-black text-white px-8 py-4 rounded-full text-base font-medium shadow-lg shadow-black/10 flex items-center justify-center gap-2 hover:bg-[#32CD32] hover:text-black transition-colors"
+              transition={{ duration: 0.3, ease: "easeOut" }}
+              className="w-full sm:w-auto bg-black text-white px-8 py-4 rounded-full text-base font-medium shadow-lg shadow-black/10 flex items-center justify-center gap-2 hover:bg-[#0a0a0a] hover:text-[#00FF00] transition-colors border border-transparent hover:border-[#00FF00]/20"
             >
               Iniciar Projeto <ArrowRight size={18} />
             </motion.a>
             
             <motion.a
               href="#portfolio"
-              whileHover={{ scale: 1.05, backgroundColor: "#f5f5f7" }}
+              whileHover={{ 
+                scale: 1.05, 
+                backgroundColor: "#f5f5f7",
+                boxShadow: "0 0 20px rgba(0, 255, 0, 0.15)"
+              }}
               whileTap={{ scale: 0.95 }}
-              className="w-full sm:w-auto bg-white text-black border border-gray-200 px-8 py-4 rounded-full text-base font-medium hover:border-gray-300 transition-colors"
+              transition={{ duration: 0.3, ease: "easeOut" }}
+              className="w-full sm:w-auto bg-white text-black border border-gray-200 px-8 py-4 rounded-full text-base font-medium hover:border-[#00FF00]/30 transition-all"
             >
               Ver Portfólio
             </motion.a>

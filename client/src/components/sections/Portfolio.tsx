@@ -52,9 +52,10 @@ export default function Portfolio() {
                 visible: { opacity: 1, y: 0, transition: { duration: 0.6 } }
               }}
               className="group cursor-pointer"
+              whileHover={{ y: -5 }}
             >
-              <div className="overflow-hidden rounded-xl bg-gray-100 aspect-[4/3] mb-5 relative">
-                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors z-10" />
+              <div className="overflow-hidden rounded-xl bg-gray-100 aspect-[4/3] mb-5 relative shadow-sm transition-shadow duration-300 group-hover:shadow-[0_0_25px_rgba(0,255,0,0.15)]">
+                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors z-10 border-2 border-transparent group-hover:border-[#00FF00]/20 rounded-xl" />
                 <motion.img 
                   src={item.image} 
                   alt={item.title}
@@ -62,10 +63,10 @@ export default function Portfolio() {
                 />
               </div>
               <div>
-                <span className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-1 block">
+                <span className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-1 block group-hover:text-[#00FF00] transition-colors">
                   {item.category}
                 </span>
-                <h3 className="text-xl font-bold text-black group-hover:text-gray-600 transition-colors">
+                <h3 className="text-xl font-bold text-black group-hover:text-black/80 transition-colors">
                   {item.title}
                 </h3>
               </div>

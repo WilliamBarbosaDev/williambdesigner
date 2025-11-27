@@ -57,10 +57,14 @@ export default function Services() {
                 hidden: { opacity: 0, y: 20 },
                 visible: { opacity: 1, y: 0, transition: { duration: 0.5 } }
               }}
-              whileHover={{ y: -5, scale: 1.01 }}
-              className="p-8 rounded-2xl border border-gray-100 hover:border-gray-200 hover:shadow-lg hover:shadow-gray-100/50 transition-all bg-white group"
+              whileHover={{ 
+                y: -5, 
+                scale: 1.01,
+                boxShadow: "0 10px 30px -10px rgba(0, 255, 0, 0.15)"
+              }}
+              className="p-8 rounded-2xl border border-gray-100 hover:border-[#00FF00]/30 transition-all bg-white group"
             >
-              <div className="w-12 h-12 rounded-full bg-gray-50 flex items-center justify-center mb-6 group-hover:bg-black group-hover:text-white transition-colors duration-300">
+              <div className="w-12 h-12 rounded-full bg-gray-50 flex items-center justify-center mb-6 group-hover:bg-black group-hover:text-[#00FF00] transition-colors duration-300 group-hover:shadow-[0_0_15px_rgba(0,255,0,0.3)]">
                 <service.icon size={24} strokeWidth={1.5} />
               </div>
               <h3 className="text-xl font-bold text-black mb-3">{service.title}</h3>
