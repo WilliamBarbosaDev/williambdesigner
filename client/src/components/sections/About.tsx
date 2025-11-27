@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { reveal } from "@/lib/animations";
-import profileImage from "@assets/style-_clean_minimalist_tech-casual_fitted_black_crew-neck_t-shirt_for_a_modern_streamlined_silhoue_r57kzasbcvzsnofvq2bs_7 1_1764253540081.png";
+import profileImage from "@assets/freepik__the-style-is-candid-image-photography-with-natural__24977 1.png";
 
 export default function About() {
   return (
@@ -14,12 +14,13 @@ export default function About() {
           className="flex flex-col md:flex-row items-center gap-16 max-w-5xl mx-auto"
         >
           <div className="w-full md:w-1/2 relative">
-            <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-gray-200 relative shadow-xl">
+            <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-gray-200 relative shadow-xl group">
               <img 
                 src={profileImage}
                 alt="William B" 
-                className="w-full h-full object-cover hover:scale-105 transition-all duration-700"
+                className="w-full h-full object-cover hover:scale-105 transition-all duration-700 filter grayscale hover:grayscale-0"
               />
+              <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500" />
             </div>
             {/* Decorative element */}
             <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-white p-4 rounded-xl shadow-lg hidden md:flex items-center justify-center">
